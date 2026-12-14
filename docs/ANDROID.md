@@ -37,3 +37,9 @@ sha256sum android/app/build/outputs/apk/debug/app-debug.apk
 ## 未完成 / 阻塞
 - 本会话环境无法下载 Android SDK（dl.google.com 被网络策略拦截），APK 只能由上述 GitHub Actions 构建。
 - 实机验收、Cloudflare 项目创建（需 Jake 本人账户）均未执行。
+
+## PWA：GitHub Pages（2026-12-14 车主选择）
+- `.github/workflows/pages.yml`：main 每次更新都会自动构建，并部署到 `https://jazkng.github.io/kids-english-learning/`。免费；网址是公开的，但设置了 `noindex`，搜索引擎不会收录。
+- 车主只需设置一次：仓库 Settings → Pages → Build and deployment → Source 选 **GitHub Actions**。
+- 用法：手机 Chrome 或 Safari 打开网址，等家长区显示 “Installed for offline use” 后，点“添加到主屏幕”。
+- 回滚：`git revert` 有问题的提交后合并，会自动重新部署；也可以在 Actions 里重新运行旧的那次部署。
