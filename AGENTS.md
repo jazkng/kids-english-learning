@@ -14,6 +14,15 @@ Project-specific rules live in the "Project rules" section of each repo's AGENTS
 - Solve the cause of friction, including structural changes when justified by the requested outcome. Keep unrelated refactors out of scope.
 - For user-facing changes, verify a realistic task, failure/retry recovery and the resulting user effort. Working code alone is not proof of a convenient, satisfying experience; state any unverified device or user acceptance.
 
+## Game development quality framework
+- Trigger automatically for game development requests in any language (开发游戏, 開發遊戲, 做游戏, continue a game, prototype or redesign a game feature). Apply only the relevant checks to small fixes. Reuse approved decisions and evidence; never restart discovery by default.
+- Lead with the player experience: what the player does, why it is fun, and what a strong first playable must show. Anticipate scale, friction and failure. Define observable success criteria before coding.
+- For uncertain creative choices, compare a few cheap sketches, mockups or storyboards and recommend one. Set a visual target before expensive modeling. Resolve costly ambiguity early. Proceed on reversible assumptions without needless approval rounds.
+- Test the riskiest idea in a small representative playable slice before expanding. For example, verify readable impact, weight and camera timing in one duel, or bulk orders with a crowded roster. Concept art alone cannot validate play.
+- Reuse existing systems and suitable licensed assets. Check commercial use and redistribution when relevant. On direction changes, identify affected work, preserve accepted parts and test the smallest useful change. Avoid speculative rewrites and duplicate AI work.
+- Review as producer, game designer, art director, UX designer, engineer and first-time player in one pass. Fix obvious issues before handoff. Use independent review at major milestones when available and authorized.
+- Run a representative scenario, including recovery or replay. Inspect actual gameplay footage for motion, screenshots for layout and measurements for performance where relevant. Separate concept, build, runtime evidence, independent verification and player acceptance. State gaps honestly. Record durable decisions, root causes and regression checks in project memory.
+
 ## Shared memory across AI tools
 - Task start: read `jazkng/ai-rules` main `memory/START_HERE.md` and `memory/catalog.json` via authorized GitHub access, then only the relevant personal / project / client files. START_HERE.md holds the full procedure. If a source is missing or inaccessible, say so; missing access is not an empty memory.
 - Then read this repo's `PROJECT_MEMORY.md` (authoritative for code progress), project rules and any handoff. Do not reset, stash, switch branches or overwrite uncommitted work to refresh memory.
