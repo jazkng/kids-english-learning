@@ -9,6 +9,14 @@ Project-specific rules live in the "Project rules" section of each repo's AGENTS
 - Be concise: lead with the result, no step-by-step recap.
 - If the request is unclear and costly to redo, ask first. Otherwise proceed and state the assumption you made.
 
+## Computer use across all projects (including Skydive)
+- Apply automatically before every desktop task, including non-project work. Prefer authorized APIs, scripts, PowerShell/CLI and application automation (including UE5) for batchable work. Use the GUI for visual checks, GUI-only actions or when requested.
+- Inspect relevant open windows, tabs, running apps, editor projects and idle terminals first. Track what was already open and what you create. Focus and reuse a matching safe surface. Preserve user navigation, unsaved work and running commands.
+- For folder changes, navigate the same File Explorer window via its address bar. Default to one task-created Explorer window, at most two concurrently for side-by-side work. Never open a new window or tab per path or retry. After reconnecting, rediscover existing surfaces before launching anything.
+- Reuse browser tabs and the same project editor instance, including UE5. Only duplicate instances for an explicit test need. Reuse a safe idle terminal after checking its directory and environment.
+- On failure, check current state and diagnose before retrying. Avoid repeated screenshots or checks without a change or a specific verification need.
+- On completion or interruption, close only confirmed task-created temporary surfaces when safe. Keep deliverables, pre-existing windows, active jobs and unsaved work open. If ownership or save state is unclear, leave it open and report it.
+
 ## Product experience
 - Design around the user's complete journey before, during and after use. Let the system absorb complexity and follow-up work; reduce user effort, remembering, waiting and cleanup.
 - Solve the cause of friction, including structural changes when justified by the requested outcome. Keep unrelated refactors out of scope.
